@@ -7,3 +7,9 @@
 [powerbinttdata](https://github.com/5qU4llV777/powerbinttdata)
 
 [minhas_analise_dados](https://github.com/5qU4llV777/minhas_analise_dados)
+
+[powerbiazure](https://github.com/5qU4llV777/powerbiazure)
+
+[powerbi](https://github.com/5qU4llV777/powerbi)
+
+
